@@ -1,0 +1,108 @@
+body{
+    font-family:Arial, sans -serif;
+    background-image:url("photo/arriere-plant.png");
+    border:3px solid;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    
+}
+.haut{
+    display:flex;
+    justify-content:space-between;
+    border-bottom:2px solid #cbe0b4;
+    align-items:center;
+    margin:20px;
+    padding:15px 30px;
+}
+.photo{
+    width:100px;
+    height:auto;
+}
+.bouton-retour{
+    text-decoration:none;
+    border-radius:20px;
+    font-weight:bold;
+    background-color:#ccd5c9;
+    color:rgb(53, 51, 51);
+    transition:background-color 0.25s esae ;
+    padding:8px 15px;
+}
+.bouton-retour:hover{
+        background-color:#1e4713;
+        color:white;
+
+
+    }
+.premier{
+    max-width:850px;
+    margin:35px auto;
+    padding:0 15px;
+    border:red 2px;
+}
+.prendre{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:13px;
+    margin:0 0 20px 0;
+}
+.etape{
+    display:flex;
+    flex-direction:column;
+    border:2px solid #cbe0b4;
+    border-radius:20px;
+    padding:25px;
+    margin:0 0  30px 0;
+}
+.etape img{
+    width:100%;
+    height:145px;
+    object-fit:cover;
+    border-radius:20px;
+}
+.etape h2{
+    text-align:center;
+    font-size: 18px;
+    color:#2f6b1e;
+}
+.terrain{
+background-color:#ffffff;
+border-radius:15px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.8);
+transition:transform 3.4s;
+}
+.terrain:hover{
+    transform:translateY(-5px);
+}
+.terrain p{
+    margin-top:10px;
+    font-size:14px;
+    font-weight:bold;
+}
+.video{
+    background-color:#dcebd0;
+    border:2px;
+    border-radius:15px;
+    height:190px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#2f6b1e;
+    font-weight:bold;
+}
+.video video{
+    width:100%;
+    height:100%;
+    border-radius:12px;
+}
+.bas{
+    text-align:center;
+    padding:20px;
+    margin-top:35px;
+    font-size:14px;
+    color:#ffffff;
+}
+
+
+
